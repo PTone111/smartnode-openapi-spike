@@ -13,7 +13,7 @@ reproducible and matches a stubbed server's behaviour.
 Requires Go (the version in `go.mod`) and network access to fetch modules.
 
 ```sh
-git clone https://github.com/A-Tao990/smartnode-openapi-spike && cd smartnode-openapi-spike
+git clone https://github.com/PTone111/smartnode-openapi-spike && cd smartnode-openapi-spike
 bash ./regen.sh --check        # regenerates into a temp file, compares with api/api.gen.go, modifies nothing
 go vet ./... && go test -count=1 ./...
 ```

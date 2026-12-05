@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/A-Tao990/smartnode-openapi-spike/api"
+	"github.com/PTone111/smartnode-openapi-spike/api"
 )
 
 type stub struct{ fail bool }

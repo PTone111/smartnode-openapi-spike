@@ -1,4 +1,4 @@
-module github.com/A-Tao990/smartnode-openapi-spike
+module github.com/PTone111/smartnode-openapi-spike
 
 go 1.27
 
